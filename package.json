@@ -1,0 +1,8 @@
+{
+  "name": "jenkins-demo",
+  "version": "1.0.0",
+  "description": "Jenkins automated testing demo",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
